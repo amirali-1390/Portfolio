@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+ul{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+/* start navbar styles */
+.navbar-container{
+    position: fixed;
+    background: #cdd6e5cc;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 2rem;
+    padding: 10px 25px;
+    border-radius: 50px;
+    backdrop-filter: blur(7px);
+}
+.navbar-container .navbar-list {
+    display: flex;
+    gap: 25px;
+    
+}
+.navbar-container .navbar-list .navbar-link{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+    position: relative;
+}
+.navbar-container .navbar-list .navbar-link:hover,
+.navbar-container .navbar-list .active{
+    background: #639af2;
+    color: #fff;
+}
+/* start tooltip of navbar */
+.navbar-container .navbar-list .navbar-link::after{
+    content: attr(data-title);
+    position: absolute;
+    top: -80%;
+    color: black;
+    background: #84b0f5;
+    padding: 5px 16px;
+    border-radius: 5px;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.4s;
+}
+.navbar-container .navbar-list .navbar-link:hover::after{
+    opacity: 1;
+    pointer-events: auto;
+    top: -85%;
+}
+/* start bottom angle */
+.navbar-container .navbar-list .navbar-link::before{
+    content: "";
+    position: absolute;
+    border-left:  8px solid transparent;
+    border-right:  8px solid transparent;
+    border-top: 8px solid #84b0f5;
+    top: -22%;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.4s;
+}
+.navbar-container .navbar-list .navbar-link:hover::before{
+    opacity: 1;
+    pointer-events: auto;
+    top: -30%;
+}
+/* section pages styles */
+.page-section{
+    height: 100dvh;
+}
+.page-section .section-title{
+    text-align: center;
+    font-size: 3rem;
+    padding-top: 45px;
+}

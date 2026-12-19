@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: varela;
+    src: url(./assets/VarelaRound-Regular.ttf) format("TrueType");
+}
+body{
+    font-family: varela, sans-serif;
+    background: linear-gradient(135deg, #9f51e7, #50008a) no-repeat;
+    height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* start container styles */
+.container{
+    position: relative;
+}
+/* strat styling card */
+.card{
+    width: 420px;
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 40px;
+    border-radius: 70px 0 70px 0;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: white;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    backdrop-filter: blur(7px);  
+}
+.card .card-title{
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+.card .card-text{
+    font-size: 17px;
+    line-height: 1.7rem;
+    opacity: 0.9;
+    margin-bottom: 25px;
+}
+.card .card-link{
+    text-decoration: none;
+    color: inherit;
+    padding: 12px 24px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 20px 0 20px 0;
+    transition: all 0.3s;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+}
+.card .card-link:hover{
+    border-radius: 0 20px 0 20px;
+    background: rgba(255, 255, 255, 0.25);
+}
+/* start shapes styling */
+.square{
+    width: 100px;
+    height: 100px;
+    background: rgba(255, 255, 255,0.15);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    border-radius: 10%;
+    position: absolute;
+    top: -15%;
+    left: -10%;
+    z-index: -1;
+}
+.circle{
+    width: 220px;
+    height: 220px;
+    background: rgba(255, 255, 255,0.15);
+    border-radius: 50%;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    position: absolute;
+    top: 50%;
+    right: -24%;
+    z-index: -1;
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Navigation Bar</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="navbar-container">
+      <ul class="navbar-list">
+        <li>
+          <a href="#home" class="navbar-link active" data-title="Home">
+            <span class="ri-home-4-line ri-xl"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#about" class="navbar-link" data-title="About">
+            <span class="ri-user-line ri-xl"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#services" class="navbar-link" data-title="Services">
+            <span class="ri-service-line ri-xl"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#portfolio" class="navbar-link" data-title="Portfolio">
+            <span class="ri-briefcase-line ri-xl"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#contact" class="navbar-link" data-title="Contact">
+            <span class="ri-chat-1-line ri-xl"></span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <!-- section pages -->
+    <section class="page-section" id="home">
+        <h2 class="section-title">Home</h2>
+    </section>
+     <section class="page-section" id="about">
+        <h2 class="section-title">About</h2>
+    </section>
+     <section class="page-section" id="services">
+        <h2 class="section-title">Services</h2>
+    </section>
+     <section class="page-section" id="portfolio">
+        <h2 class="section-title">Portfolio</h2>
+    </section>
+     <section class="page-section" id="contact">
+        <h2 class="section-title">Contact</h2>
+    </section>
+
+    <script>
+        const menulinks = document.querySelectorAll(".menu-link");
+        
+        menulinks.forEach((link) => {
+            link.addEventListener("click", (e) => {
+                menulinks.forEach((link) => link.classList.remove("active"));
+                link.classList.add("active");
+            });
+          });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,236 @@
+*{
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box;
+}
+html{
+    direction: rtl;
+    scroll-behavior: smooth;
+}
+body{
+    font-family: sans-serif , tahoma;
+    background-color: darkslateblue;
+}
+/* header of site */
+#header{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 70px;
+    padding: 10px 25px;
+    position: fixed;
+    width: 95%;
+    /* right: 2.5%; */
+    right: 0;
+    left: 0;
+    top: 20px;
+    margin: 0 auto;
+    z-index: 10;
+}
+/* navbar of site */
+#header .navbar-list{
+    display: flex;
+    gap: 30px;
+}
+ul{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+/* logo of header */
+#header .logo-link{
+    line-height: 0;
+}
+.logo{
+    width: 60px;
+}
+/* contact link */
+.contact{
+    background-color: darkslateblue;
+    color: white;
+    padding: 7px 13px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+.contact-icon{
+    margin-right: 5px;
+}
+.contact:hover{
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+}
+#header .navbar-list .sub-menu li a{
+    display: block;
+    padding: 0.3rem;
+    border-radius: 10px;
+   
+}
+#header .navbar-list .sub-menu{
+    background: slateblue;
+    color: white;
+    width: 200px;
+    padding: 10px;
+    border-radius: 10px;
+    position: absolute;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s;
+    top: 100%;
+
+
+}
+#header .navbar-list .sub-menu li a:hover{
+    background: white;
+    color: slateblue;
+}
+/* show sub-menu */
+#header .navbar-list > li{
+    padding: 15px 0;
+}
+#header .navbar-list .link{
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+#header .navbar-list .link::after{
+    content: "";
+    width: 100%;
+    height: 2px;
+    background-color: black;
+    position: absolute;
+    bottom: 0;
+    right: -100%;
+    transition: all 0.4s;
+}
+#header .navbar-list .link:hover::after{
+    right: 0;
+    overflow: auto;
+}
+#header .navbar-list #product-item{
+    position: relative;
+    padding: 15px 0;
+}
+#header .navbar-list #product-item:hover .sub-menu{
+    opacity: 1;
+    pointer-events: auto;
+}
+/* main of site */
+.menu-container{
+    margin-top: 170px;
+}
+.menu-list{
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+    margin: 80px 40px;
+}
+.menu-list .menu-item{
+    background-color: #ffffff2c;
+    border-radius: 18px;
+    width: 30%;
+    color: white;
+    padding: 20px;
+    position: relative;
+}
+.menu-list .menu-item .menu-img{
+width: 12.5rem;
+height: 12.5rem;
+object-fit: contain;
+display: block;
+margin: 0 auto;
+}
+
+.menu-list .menu-item .menu-title{
+    border-top: 1px solid white;
+    padding-top: 15px;
+    margin-bottom: 10px;
+}
+.menu-list .menu-item .menu-info-box{
+    display: flex;
+    justify-content: space-between;
+}
+.menu-list .menu-item .menu-info-box .order-link{
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.menu-list .menu-item .menu-info-box .order-link:hover{
+    opacity: 0.7;
+}
+.menu-list .menu-item .like-btn{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    border: none;
+    background: #ffffff2c;
+    color: white;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+    transition: all 0.3s;
+    opacity: 0;
+    pointer-events: none;
+}
+.menu-list .menu-item .like-btn:hover{
+    background: darkslateblue;
+    scale: 1.1;
+    top: 13px;
+    right: 13px;
+}
+
+/* show like button */
+.menu-list .menu-item:hover .like-btn{
+    opacity: 1;
+    pointer-events: auto;
+}
+.menu0list .menu-item .like-btn:focus{
+    background-color: rgb(222, 21, 21);
+}
+/* footer of site */
+#footer{
+    background-color: white;
+    padding: 20px;
+    padding-top: 40px;
+}
+#footer .footer-info-box{
+    display: flex;
+    gap: 80px;
+    align-items: center;    
+}
+#footer .footer-info-box .footer-section{
+    width: 50%;
+}
+#footer .footer-info-box .footer-section .footer-title{
+    margin-bottom: 10px;
+} 
+#footer .footer-info-box .footer-section .footer-text{
+    line-height: 35px;
+}
+#footer .footer-info-box .footer-section .footer-list .footer-link{
+    margin-bottom: 10px;
+}
+/* copy right text */
+#footer .footer-copyright{
+    text-align: center;
+    margin-top: 40px;
+}
+#footer .go-top-link{
+    background-color: darkslateblue;
+    color: white;
+    padding: 10px 10px;
+    border-radius: 10px;
+    position: fixed;
+    z-index: 100;
+    bottom: 10px;
+    right: 10px;
+} 

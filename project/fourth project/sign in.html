@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in form</title>
+    <link rel="stylesheet" href="./css/sign in styles.css">
+</head>
+<body>
+<div id="form-container">
+    <h2 class="form-title">Sign in form </h2>
+    <form action="#" method="post">
+     <div>
+        <label for="name">Full Name</label>
+        <input type="text" placeholder="e.g. Amirali beigi" name="fullName" id="name" class="input-box" required>
+     </div>
+
+     <div>
+        <label for="email">Email Adress</label>
+        <input type="email" placeholder="you@example.com" name="email" id="email" class="input-box" required>
+     </div>
+
+      <div>
+        <label for="password">Password</label>
+        <input type="password" placeholder="Choose a strong password" name="password" id="password" class="input-box" required>
+     </div>
+
+      <div>
+        <label for="bio">Short Bio</label>
+        <textarea id="text" name="comment" id="bio" placeholder="Tell us about yourself" rows="3" class="input-box" required></textarea>
+       </div>
+
+      <div>
+        <label for="nation">Country</label>
+        <select name="country" id="nation" class="input-box" required>
+            <option value="placeholder" disabled selected>Select your country</option>
+            <option value="Iran">Iran</option>
+            <option value="Iraq">Iraq</option>
+            <option value="Afghanistan">Afghanistan</option>
+            <option value="USA">USA</option>
+            <option value="Canada">Canada</option>
+            <option value="England">England</option>
+            <option value="Germany">Germany</option>
+            <option value="Italy">Italy</option>
+            <option value="UAE">UAE</option>
+            <option value="Ukraine">Ukraine</option>
+            <option value="China">China</option>
+            <option value="Japan">Japan</option>
+        </select>
+       </div>
+      <div>
+        <label>Gender</label>
+        <div class="option-group">
+        <label for="male">
+        <input type="radio" name="gender" id="male" value="male" required>
+        Male
+        </label>
+
+        <label for="female">
+        <input type="radio" name="gender" id="female" value="female" required>
+        Female
+        </label>
+
+        <label for="other">
+        <input type="radio" name="gender" id="other" value="other" required>
+        Other
+        </label>
+        </div>
+     </div>
+
+     <button type="submit" class="register-btn">Register</button>
+    </form>
+</div>
+</body>
+</html>

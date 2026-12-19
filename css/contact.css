@@ -1,0 +1,201 @@
+:root{
+    --text-color: #ABB2BF;
+    --color: #fff;
+}
+
+body.light{
+    --text-color: #282C33;
+    --color: #28292a; 
+}
+
+/* contact styles */
+.contact-container{
+    width: 70%;
+    margin: 0 auto;
+    position: relative;
+    margin-top: 7rem;
+}
+.contact-container .contact-title-box .title{
+    font-size: 2rem;
+    font-weight: 400;
+    margin-bottom: 2rem;
+}
+.contact-container .contact-wrapper{
+    display: flex;
+}
+.contact-container .contact-wrapper .contact-sec{
+    width: 50%;
+}
+
+/* left */
+.contact-container .contact-wrapper .left-sec .contact-description{
+    color: var(--text-color);
+    margin-bottom: 2rem;
+}
+
+/* right */
+.contact-container .contact-wrapper .right-sec{
+    text-align: right;
+    align-self: flex-end;
+}
+.contact-container .contact-wrapper .right-sec .message-box{
+    border: 1px solid var(--text-color);
+    display: inline-block;
+    padding: 1rem;
+    text-align: left;
+}
+
+.contact-container .contact-wrapper .right-sec .message-box .message-header-title{
+    margin-bottom: 1rem;
+}
+
+/* social list */
+.contact-container .contact-wrapper .right-sec .social-list{
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+.contact-container .contact-wrapper .right-sec .social-list .social-link{
+    color: var(--text-color);
+    transition: all 0.3s;
+}
+.contact-container .contact-wrapper .right-sec .social-list .social-link:hover{
+    color: var(--color);
+}
+
+/* contact-shape */
+.contact-container .contact-shape{
+    position: absolute;
+    left: -25%;
+    bottom: 100px;
+}
+
+/* ======================== 
+    media styles
+===========================*/
+.media-container{
+    width: 70%;
+    margin: 3rem auto;
+    position: relative;
+}
+.media-container .media-title{
+    font-size: 2rem;
+    font-weight: 400;
+    margin-bottom: 2rem;
+}
+.media-container .media-list{
+    display: flex;
+    gap: 1rem;
+}
+.media-container .media-list .media-link{
+    color: var(--text-color);
+    transition: all 0.3s;  
+}
+.media-container .media-list li{
+    overflow: hidden;
+    position: relative;
+    padding: 5px 0;
+}
+.media-container .media-list .media-link::after{
+    content: "";
+    width: 100%;
+    height: 2px;
+    background: var(--color);
+    position: absolute;
+    bottom: 0;
+    left: -100%;
+    transition: all 0.3s;
+}
+.media-container .media-list .media-link:hover::after{
+    overflow: auto;
+    left: 0;
+}
+.media-container .media-list .media-link:hover{
+    color: var(--color);
+}
+
+/* shapes */
+.media-container .shape , .shape-light{
+    position: absolute;
+    left: -25%;
+    top: 0;
+}
+
+/* ========================
+   responsive
+=========================== */
+@media (max-width: 1200px){
+    .contact-container .contact-shape,
+    .media-container .shape, .shape-light{
+        display: none;
+    }
+}
+
+@media (max-width: 992px){
+    .contact-container{ width: 85%; margin-top: 5rem; }
+    .contact-container .contact-wrapper{ flex-direction: column; gap: 2rem; }
+    .contact-container .contact-wrapper .contact-sec{ width: 100%; }
+    .contact-container .contact-wrapper .right-sec{
+        align-self: flex-start;
+        text-align: left;
+    }
+    .contact-container .contact-wrapper .right-sec .message-box{
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .media-container{ width: 85%; margin: 2.5rem auto; }
+    .media-container .media-list{ flex-wrap: wrap; gap: 0.8rem; }
+}
+
+@media (max-width: 768px){
+    .contact-container{ width: 88%; margin-top: 4rem; }
+    .contact-container .contact-title-box .title{ font-size: 1.6rem; }
+
+    .contact-container .contact-wrapper .left-sec .contact-description{
+        font-size: 0.9rem;
+        margin-bottom: 1.5rem;
+    }
+    .contact-container .contact-wrapper .right-sec .message-box{
+        padding: 0.8rem;
+        font-size: 0.9rem;
+    }
+    .contact-container .contact-wrapper .right-sec .message-box .message-header-title{
+        margin-bottom: 0.7rem;
+        font-size: 1rem;
+    }
+    .contact-container .contact-wrapper .right-sec .social-list{ gap: 0.5rem; }
+    .contact-container .contact-wrapper .right-sec .social-list .social-link{ font-size: 0.9rem; }
+    .media-container{ width: 88%; margin: 2rem auto; }
+    .media-container .media-title{ font-size: 1.6rem; margin-bottom: 1.5rem; }
+    .media-container .media-list{ gap: 0.6rem; }
+}
+
+@media (max-width: 576px){
+    .contact-container{ width: 92%; margin-top: 3rem; }
+    .contact-container .contact-title-box .title{ font-size: 1.4rem; margin-bottom: 1.5rem; }
+
+    .contact-container .contact-wrapper .left-sec .contact-description{
+        font-size: 0.85rem;
+        margin-bottom: 1rem;
+    }
+    .contact-container .contact-wrapper .right-sec .message-box{
+        padding: 0.7rem;
+        font-size: 0.8rem;
+    }
+    .contact-container .contact-wrapper .right-sec .message-box .message-header-title{
+        margin-bottom: 0.5rem;
+        font-size: 0.9rem;
+    }
+    .contact-container .contact-wrapper .right-sec .social-list{ gap: 0.4rem; }
+    .contact-container .contact-wrapper .right-sec .social-list .social-link{ font-size: 0.8rem; }
+
+    .media-container{ width: 92%; margin: 1.5rem auto; }
+    .media-container .media-title{ font-size: 1.4rem; margin-bottom: 1rem; }
+    .media-container .media-list{
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    .media-container .media-list li{ padding: 3px 0; }
+    .media-container .media-list .media-link{ font-size: 0.85rem; }
+}

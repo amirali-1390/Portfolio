@@ -1,0 +1,168 @@
+:root{
+    --text-color: #ABB2BF;
+    --color: #fff;
+    --bg-color: #282C33;
+}
+
+body.light{
+    --text-color: #282C33;
+    --color: #282C33;
+    --bg-color: #fff;
+}
+
+/* project styles */
+.project-container{
+    width: 70%;
+    margin: 0 auto;
+    position: relative;
+    margin-top: 7rem;
+}
+
+/* project list styles */
+.project-container .project-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+.project-container .project-title-box .project-title{
+    font-size: 2rem;
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+}
+.project-container .project-title-box .project-text{
+    color: var(--text-color);
+    margin-bottom: 3rem;
+}
+.project-container .project-title-box .project-title.title{
+    margin-bottom: 2rem;
+}
+.project-container .project-list .project-card{
+    border: 1px solid var(--text-color);
+    width: 344.188px;
+}
+.project-container .project-list .project-card .project-img{
+     width: 100%;
+     aspect-ratio: 16/9;
+     display: block;
+     object-fit: cover;
+}
+.project-container .project-list .project-card .project-technologies{
+    border-block: 1px solid var(--text-color);
+    color: var(--text-color);
+    padding: 0.5rem;
+}
+
+/* project details info */
+.project-container .project-list .project-info-box{
+    padding: 1rem;
+} 
+
+.project-container .project-list .project-card .project-info-box .project-text{
+    margin: 1rem 0;
+    color: var(--text-color);
+}
+
+.project-container .project-list .project-info-box .project-actions{
+    display: flex;
+    gap: 1rem;
+}
+.project-container .project-list .project-info-box .project-actions .project-link{
+    border: 1px solid var(--text-color);
+    padding: 0.3rem 1rem;
+    color: var(--text-color);
+    transition: all 0.3s;
+}
+.project-container .project-list .project-info-box .project-actions .project-link.project-live{
+    border: 1px solid #C778DD;
+    background: var(--bg-color);
+    color: var(--color);
+}
+.project-container .project-list .project-info-box .project-actions .project-link.project-live:hover{
+    background: #c778dd33;
+}
+.project-container .project-list .project-info-box .project-actions .project-link:hover{
+    background: #abb2bf33;
+}
+
+/* project shape */
+.project-container .project-shape , .project-shape-light{
+    position: absolute;
+    left: -24%;
+    top: 28%;
+}
+.project-container .second-project-shape{
+    width: 150px;
+    height: 150px;
+    border: 1px solid var(--text-color);
+    position: absolute;
+    right: -28%;
+    top: 28%;
+}
+/* small project styles */
+.small-project-container{
+    width: 70%;
+    margin: 0 auto;
+    position: relative;
+    margin-top: 7rem;
+}
+.small-project-container .small-project-title{
+    font-size: 2rem;
+    font-weight: 400;
+    margin-block: 3rem;
+}
+/* small project list styles */
+.small-project-container .small-project-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.small-project-container .small-project-list .small-project-card{
+    width: 331px;
+    border: 1px solid var(--text-color);
+}
+.small-project-container .small-project-list .small-project-card .small-project-lang{
+    padding: 0.5rem;
+    border-bottom: 1px solid var(--text-color);
+    color: var(--text-color);
+}
+.small-project-container .small-project-list .small-project-card .small-project-info-box{
+    padding: 1rem;
+    height: 210px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.small-project-container .small-project-list .small-project-card .small-project-info-box .small-project-text{
+    color: var(--text-color);
+}
+.small-project-container .small-project-list .small-project-card .small-project-info-box .small-project-action .small-project-link{
+    border: 1px solid #C778DD;
+    padding: 0.3rem 1rem;
+    color: var(--color);
+    margin: auto;
+    transition: all 0.3s;
+}
+.small-project-container .small-project-list .small-project-card .small-project-info-box .small-project-action .small-project-link:hover{
+    background: #c778dd33;
+}
+/* small shapes */
+.small-project-container .small-project-shape{    
+    width: 150px;
+    height: 150px;
+    border: 1px solid var(--text-color);
+    position: absolute;
+    ;left: -28%;
+    top: -4%;
+}
+.small-project-container .second-small-project-shape , .second-small-project-shape-light{
+    position: absolute;
+    right: -22%;
+    top: 35%;
+}
+.small-project-container .third-small-project-shape , .third-small-project-shape-light{
+    position: absolute;
+    left: -24%;
+    bottom: 0;
+}

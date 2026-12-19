@@ -1,0 +1,260 @@
+:root{
+    --text-color: #ABB2BF;
+    --color: #fff;
+}
+
+body.light{
+    --text-color: #282C33;
+    --color: #28292a; 
+}
+
+.about-container{
+    width: 70%;
+    margin: 7rem auto;
+    position: relative;
+}
+.about-container .about-title-box .title{
+    font-size: 2rem;
+    font-weight: 400;
+    margin-bottom: 0.4rem;
+}
+.about-container .about-title-box .about-qs{
+    color: var(--text-color);
+    margin-bottom: 2rem;
+}
+.about-container .about-wrapper{
+    display: flex;   
+    gap: 3rem;
+}
+.about-container .about-wrapper .about-sec{
+    width: 50%;
+    justify-content: space-between;
+}
+
+/* left section */
+.about-container .about-wrapper .left-sec .about-description{
+    color: var(--text-color);
+    margin-bottom: 1.5rem;
+}
+
+/* right section */
+.about-container .about-wrapper .right-sec{
+    text-align: right;
+    margin-top: -10%;
+    position: relative;
+} 
+.about-container .about-wrapper .right-sec .about-img{
+    border-bottom: 1px solid #C778DD;  
+}
+.about-container .about-wrapper .right-sec .second-shape , .second-shape-light{
+    position: absolute;
+    top: 60px;
+    right: 300px;
+}
+
+/* shapes */
+.about-container .about-shape{
+    width: 150px;
+    height: 150px;
+    border: 1px solid var(--text-color);
+    position: absolute;
+    right: -28%;
+    top: 40px;
+}
+
+.about-container .sec-shape , .sec-shape-light{
+    position: absolute;
+    left: -26%;
+    top: 40%;
+}
+
+/* ======================= 
+   slogan styles
+==========================*/
+.slogan-container{
+    width: 70%;
+    margin: 0 auto;
+    position: relative;
+}
+.slogan-container .slogan-box{
+    border: 1px solid var(--text-color);
+    padding: 1rem;
+    display: inline-block;
+}
+.slogan-container .slogan-box .text{
+    color: var(--color);
+    font-size: 25px;
+    font-weight: 500;
+}
+
+/*======================== 
+   skill styles
+=========================*/
+.skill-container{
+    width: 70%;
+    margin: 12rem auto;
+    position: relative;
+}
+.skill-container .skill-title{
+    font-size: 2rem;
+    font-weight: 400;
+    margin-bottom: 2rem;
+}
+
+/* skill list styles */
+.skill-container .skill-list{
+    display: flex;
+    gap: 1rem;
+}
+.skill-container .skill-list .skill-card{
+    border: 1px solid var(--text-color);
+}
+.skill-container .skill-list .skill-card .skill-title-name{
+    padding: 0.5rem;
+    border-bottom: 1px solid var(--text-color);
+    color: var(--color);
+    font-weight: bold;
+}
+.skill-container .skill-list .skill-card .skill-info-box{
+    padding: 1rem;
+}
+.skill-container .skill-list .skill-card .skill-title-text{
+    color: var(--text-color);
+    line-height: 28px;
+}
+
+/* shape */
+.skill-container .shape , .shape-light{
+    position: absolute;
+    right: -24% !important;
+    top: -50%;
+}
+
+/*===================== 
+    facts styles 
+=======================*/
+.fact-container{
+    width: 70% !important;
+    display: block;
+    margin: 0 auto;
+    position: relative;
+}
+.fact-container .title{
+    font-size: 2rem;
+    font-weight: 400;
+    margin-bottom: 2rem;
+}
+
+/* fact list styles */
+.fact-container .fact-list{
+    display: flex;
+    gap: 1rem;
+}
+.fact-container .fact-list .fact-sec{
+    width: 50%;
+}
+/* left */
+.fact-container .fact-list .left-sec{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+.fact-container .fact-list .left-sec .title-name{
+    border: 1px solid var(--text-color);
+    color: var(--text-color);
+    display: inline-block;
+    padding: 0.5rem;
+}
+.fact-container .fact-list .left-sec .title-name .title-highlight{
+    color: var(--color);
+    font-weight: bold;
+}
+/* right */
+.fact-container .fact-list .right-sec{
+    position: relative;
+}
+.fact-container .fact-list .right-sec .second2-shape{
+    position: absolute;
+    bottom: 20%;
+    right: 20%;
+}
+.fact-container .fact-list .right-sec .shape2 , .shape2-light{
+    position: absolute;
+    bottom: 60%;
+    right: 50%;
+}
+/* shapes */
+.fact-container .sub-shape{
+    width: 150px;
+    height: 150px;
+    border: 1px solid var(--text-color);
+    position: absolute;
+    left: -28%;
+    top: 70px;
+}
+.fact-container .sec2-shape , .sec2-shape-light{
+    position: absolute;
+    bottom: -30%;
+    right: -21%;
+}
+
+/* ========================
+   responsive
+=========================== */
+@media (max-width: 1200px){
+    .about-container .about-shape,
+    .about-container .sec-shape, .sec-shape-light,
+    .about-container .about-wrapper .right-sec .second-shape, .second-shape-light,
+    .skill-container .shape, .shape-light,
+    .fact-container .sub-shape,
+    .fact-container .sec2-shape, .sec2-shape-light,
+    .fact-container .fact-list .right-sec .second2-shape,
+    .fact-container .fact-list .right-sec .shape2, .shape2-light{
+        display: none;
+    }
+}
+
+@media (max-width: 992px){
+    .about-container{ width: 85%; margin: 5rem auto; }
+    .about-container .about-wrapper{ flex-direction: column; gap: 2rem; }
+    .about-container .about-wrapper .about-sec{ width: 100%; }
+    .about-container .about-wrapper .right-sec{ margin-top: 0; text-align: center; }
+    .about-container .about-wrapper .right-sec .about-img{ width: 60%; }
+
+    .slogan-container{ width: 85%; }
+    .slogan-container .slogan-box .text{ font-size: 20px; }
+
+    .skill-container{ width: 85%; margin: 6rem auto; }
+    .skill-container .skill-list{ flex-wrap: wrap; }
+    .skill-container .skill-list .skill-card{ flex: 1 1 45%; }
+
+    .fact-container{ width: 85% !important; }
+    .fact-container .fact-list{ flex-direction: column; }
+    .fact-container .fact-list .fact-sec{ width: 100%; }
+    .fact-container .fact-list .right-sec{ text-align: center; margin-top: 2rem; }
+}
+
+@media (max-width: 768px){
+    .about-container{ width: 88%; margin: 4rem auto; }
+    .about-container .about-title-box .title{ font-size: 1.6rem; }
+    .slogan-container .slogan-box{ padding: 0.8rem; }
+    .slogan-container .slogan-box .text{ font-size: 17px; }
+    .skill-container{ width: 88%; margin: 4rem auto; }
+    .skill-container .skill-title{ font-size: 1.6rem; }
+    .skill-container .skill-list .skill-card{ flex: 1 1 100%; }
+    .fact-container{ width: 88% !important; }
+    .fact-container .title{ font-size: 1.6rem; }
+}
+
+@media (max-width: 576px){
+    .about-container{ width: 92%; margin: 3rem auto; }
+    .about-container .about-title-box .title{ font-size: 1.4rem; }
+    .about-container .about-wrapper .right-sec .about-img{ width: 80%; }
+    .slogan-container{ width: 92%; }
+    .slogan-container .slogan-box .text{ font-size: 15px; }
+    .skill-container{ width: 92%; margin: 3rem auto; }
+    .skill-container .skill-title{ font-size: 1.4rem; }
+    .fact-container{ width: 92% !important; }
+    .fact-container .title{ font-size: 1.4rem; }
+    .fact-container .fact-list .left-sec .title-name{ font-size: 0.85rem; padding: 0.4rem; }
+}
